@@ -20,5 +20,5 @@
 
 
 [リンク](https://github.com)  
-![ドリバー](wiki/images/dri.jpg　"サンプル")  
+![ドリバー](wiki/images/dri.png "サンプル")  
     printf("Hello World");
